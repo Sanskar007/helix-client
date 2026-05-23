@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-950: #020617;
+  --color-slate-900: #0f172a;
+  --color-slate-800: #1e293b;
+  --color-emerald-500: #10b981;
+}
+
+@layer base {
+  html, body, #root {
+    @apply h-full w-full m-0 p-0 overflow-hidden text-slate-200 antialiased;
+    background: transparent !important;
+    background-color: transparent !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Custom Scrollbar for Workspace */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-700/50 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-500/50;
+  }
+}
+
+/* React Flow customizations */
+.react-flow__panel {
+  @apply text-slate-400;
+}
+.react-flow__controls button {
+  @apply !bg-slate-800 !border-slate-700 hover:!bg-slate-700 !text-slate-300;
+}
+.react-flow__node {
+  @apply rounded-xl;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
